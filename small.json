@@ -1,0 +1,30 @@
+{
+    "chefs":[
+        {
+            "name": "Pete",
+            "likes": ["tomatoes","Chicken","Rice","onion","garlic","Ginger"],
+            "dislikes":["Tofu","sesame oil"],
+            "schedule":["Monday","Wednesday","Sunday"]
+        }
+
+    ],
+    "recipes":[
+        {
+            "name": "Chicken Cacciatore",
+            "ingredients": ["mushrooms","chicken","onion","carrot","celery","garlic","parsley","rosemary","red pepper flakes","red wine","tomatoes"],
+            "cook time": "105",
+            "link": "https://cooking.nytimes.com/recipes/1015416-chicken-cacciatore?smid=share-url"
+        },
+        {
+            "name": "Lemon-Miso Tofu with Broccoli ",
+            "ingredients":["Tofu","Miso","Honey","Ginger","sesame oil","Rice","Broccoli"],
+            "cook time":"30"
+        }
+    ],
+    "categories":[
+        
+
+    ]
+
+    
+}

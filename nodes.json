@@ -1,0 +1,97 @@
+{
+    "chefs":[
+        {
+            "name": "Pete",
+            "likes": ["Tomatoes","Bell Pepper","Chicken","salmon","Red Wine","Rice","anchovy","Bacon","Spaghetti","soy sauce","cannellini beans","greens"],
+            "dislikes":["Tofu","Butternut Squash","ketchup"],
+            "schedule":["Monday","Wednesday","Sunday"]
+        },
+        {
+            "name": "Morgan",
+            "likes": ["ginger","ricotta","Tofu","Broccoli","Rice","Tomatoes","Spaghetti","mustard","soy sauce","greens"],
+            "dislikes":["Chicken","Mushrooms","ketchup","bacon"],
+            "schedule":["Monday","Tuesday","Wednesday"]
+        }
+
+
+    ],
+    "recipes":[
+        {
+            "name":"Roasted Tomato and White Bean Stew",
+            "ingredients":["parsley","thyme","Lemon","tomatoes","onion","red pepper flakes","cannellini beans","Chicken Stock","garlic"],
+            "cook time":"30",
+            "link":"https://cooking.nytimes.com/recipes/1020926-roasted-tomato-and-white-bean-stew"
+        },
+        {
+            "name": "Braised White Beans and Greens with Parmesan",
+            "ingredients": ["onion","garlic","Chicken Stock","fennel","red pepper flakes","greens","cannellini beans","mozzarella","Parmesan","Bread"],
+            "cook time":"30",
+            "link":"https://cooking.nytimes.com/recipes/1021902-braised-white-beans-and-greens-with-parmesan?q=braised%20"
+
+        },
+        {
+            "name": "Chicken Cacciatore",
+            "ingredients": ["mushrooms","chicken","onion","carrot","celery","garlic","parsley","rosemary","red pepper flakes","red wine","tomatoes"],
+            "cook time": "105",
+            "link": "https://cooking.nytimes.com/recipes/1015416-chicken-cacciatore?smid=share-url"
+        },
+        {
+            "name": "Lemon-Miso Tofu with Broccoli ",
+            "ingredients":["Tofu","Miso","Honey","Ginger","sesame oil","Rice","Broccoli"],
+            "cook time":"30",
+            "link":"https://cooking.nytimes.com/recipes/1026706-lemon-miso-tofu-with-broccoli"
+        },
+        {
+            "name":"Spaghetti Napolitan",
+            "ingredients": ["Spaghetti","ketchup","soy sauce","Worchestershire sauce","sugar","olive oil","garlic","carrot","Bell Pepper","Bacon","Onion","Egg"],
+            "cook time": "25",
+            "link":"https://cooking.nytimes.com/recipes/1026960-spaghetti-napolitan?smid=share-url"
+        },
+        {
+            "name":"Salmon and Broccoli Bowl",
+            "ingredients":["Salmon","olive oil","Onion","Broccoli","Rice","mustard","anchovy"],
+            "cook time":"45",
+            "link":"https://cooking.nytimes.com/recipes/787068090-roasted-salmon-and-broccoli-bowl?smid=share-url"
+        },
+        {
+            "name":"Minty Chicken and Peas",
+            "ingredients":["Chicken","Peas","garlic","Rice Vinegar","Shallots","Chicken Stock"],
+            "cook time":"35",
+            "link":"https://cooking.nytimes.com/recipes/775244489-chicken-with-peas-and-mint?smid=share-url"
+
+        },
+        {
+            "name":"Brown-Butter Orzo With Butternut Squash",
+            "ingredients":["Butternut Squash","Shallots","Sage","Chicken Stock","Lemon","Ricotta","Parmesan"],
+            "cook time":"45",
+            "link":"https://cooking.nytimes.com/recipes/1022791-brown-butter-orzo-with-butternut-squash?smid=share-url"
+        }
+
+    ],
+    "categories":[
+        {
+            "category": "Protein",
+            "members":["Poultry","Fish","Tofu","Egg"]
+        },
+        {
+            "category": "Poultry",
+            "members": ["Chicken"]
+        },
+        {
+            "category":"Fish",
+            "members":["Salmon"]
+        },
+        {
+            "category":"Condiment",
+            "members":["Soy Sauce","ketchup","Worchestershire sauce","mustard"]
+        }
+
+    ],
+    "house":[
+        {
+            "ingredients": ["cannellini beans","chicken","tomatoes","Rice"]
+        }
+    ]
+
+    
+}
