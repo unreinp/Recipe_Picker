@@ -42,11 +42,9 @@ def make_graph_from_json(filename,G):
             G.add_node(member,type="ingredient")
             G.add_edge("HOUSE",member,relationship ="has")
     for u,v,d in G.edges("HOUSE", data = True):
-        print(f" loop 1 ingredient type? {v} has? {d.get("relationship")})")
         for ingredient, node, data in G.edges(v, data = True):
             if data.get("relationship")== "uses":
                  G.nodes[node]['convenience'] += 1
-                 print(f"{node} {G.nodes[node]}")
                 
 def drawKG(G):
 

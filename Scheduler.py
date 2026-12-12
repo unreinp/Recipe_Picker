@@ -6,8 +6,8 @@ import matplotlib.pyplot as plt
 from Recipe_Ranker import Recipe_Score
 from Recipes_Chefs_Graph import make_graph_from_json
 DAYS = [
-    "Monday", "Tuesday", "Wednesday",
-    "Thursday", "Friday", "Saturday", "Sunday"
+    "MONDAY", "TUESDAY", "WEDNESDAY",
+    "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY"
 ]
 class chef:
     def __init__(self,name,schedule):
@@ -50,11 +50,19 @@ def assign_days(sourcefile,startdate = "today", period = 7,meals=4):
 
     return dfs(0,used_days)
 
-def print_menu(schedule):
-    for n in schedule:
+def print_menu(assignments):
+    schedule= dict()
+    for day in DAYS:
+        schedule[day] = None
+    for n in assignments:
+        schedule[n[0]] = n[1],n[2]
         print(f"on {n[0]} {n[1]} is making {n[2]}")
-        
-
+    print(f"schdule is a {type(schedule)} it looks like this {schedule}")
+    for day in DAYS:
+        if schedule[day] == None:
+            pass
+        else:
+            print(f"on {day}, {schedule[day][0]} is making {schedule[day][1]}")
 def switchindex(i,max):
     if i == max:
         return 0
@@ -69,19 +77,18 @@ def main():
 
     chef_days = assign_days("nodes.json")
     print(chef_days)
-    Schedule = []
+    assignments = []
     used_recipes = set()
     for chef,days in chef_days.items():
         Recipes = Recipe_Score(G,chef)
-        print(f"Small Test: {Recipes}")
         for day in days:
             dinner = Recipes.pop()
             while dinner in used_recipes:
                 dinner = Recipes.pop()
             
-            Schedule.append([day,chef, dinner])
+            assignments.append([day,chef, dinner])
             used_recipes.add(dinner)
-    print_menu(Schedule)
+    print_menu(assignments)
         
 
         

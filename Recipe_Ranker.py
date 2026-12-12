@@ -2,7 +2,7 @@ from Recipes_Chefs_Graph import make_graph_from_json
 import networkx as nx
 import matplotlib.pyplot as plt
 import json
-
+DAYS_OF_WEEK = ["MONDAY","TUESDAY", "WEDNESDAY","THURSDAY","FRIDAY","SATURDAY","SUNDAY"]
 
 def Recipe_Score(G,chef_name,top_n = 5):
     """Recommend recipes to a chef based on the number of chef -> ingredient -> recipe meta-paths"""
@@ -22,7 +22,6 @@ def Recipe_Score(G,chef_name,top_n = 5):
             liked_ingredients.append(v)
         if d.get("relationship") == "dislikes":
             disliked_ingredients.append(v)
-    print(f"Recipe_Score {chef_name} likes:{liked_ingredients}")
     seen_recipes = []
     while (liked_ingredients):
         i = liked_ingredients.pop()
@@ -42,14 +41,12 @@ def Recipe_Score(G,chef_name,top_n = 5):
                     else:
                         G.nodes[v][chef_name] = -1
                         seen_recipes.append(v)
-    print(seen_recipes)
     result = []
     for r in seen_recipes:
         #score for convenience
 
         #normalize score
         G.nodes[r][chef_name] = (G.nodes[r][chef_name] + G.nodes[r]['convenience']) / G.degree(r)
-        print(f"node: {r},  {G.nodes[r]}")
         result.append((r,G.nodes[r][chef_name]))
     result.sort(key = lambda x: x[1])
     return result
