@@ -4,7 +4,7 @@ import json
 import networkx as nx
 import matplotlib.pyplot as plt
 from Recipe_Ranker import Recipe_Score
-from Recipes_Chefs_Graph import make_graph_from_json
+from Recipes_Chefs_Graph import make_graph_from_json, drawKG
 DAYS = [
     "MONDAY", "TUESDAY", "WEDNESDAY",
     "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY"
@@ -58,11 +58,14 @@ def print_menu(assignments):
         schedule[n[0]] = n[1],n[2]
         print(f"on {n[0]} {n[1]} is making {n[2]}")
     print(f"schdule is a {type(schedule)} it looks like this {schedule}")
+    with open("Schedule.txt","w") as file:
+        print("*** Schedule for This Week ***\n",file=file)
     for day in DAYS:
         if schedule[day] == None:
             pass
         else:
-            print(f"on {day}, {schedule[day][0]} is making {schedule[day][1]}")
+            with open("Schedule.txt","a") as file:
+                print(f"on {day}, {schedule[day][0]} is making {schedule[day][1]}",file=file)
 def switchindex(i,max):
     if i == max:
         return 0
@@ -74,7 +77,7 @@ def main():
     make_graph_from_json("nodes.json",G)
 #    PeteScores = Recipe_Score(G,"PETE")
 #    MorganScores =Recipe_Score(G,"MORGAN")
-
+    drawKG(G)
     chef_days = assign_days("nodes.json")
     print(chef_days)
     assignments = []
